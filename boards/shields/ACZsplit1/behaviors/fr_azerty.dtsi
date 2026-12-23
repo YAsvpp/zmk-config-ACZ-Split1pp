@@ -1,0 +1,277 @@
+/ {
+    behaviors {
+
+        // caractères spéciaux isole et simplifiés pour layout AZERTY 
+            FR_LESS: FR_inferieur {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp NUBS>, <&kp NUBS>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_GREATER: FR_superieur {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(NUBS)>, <&kp LS(NUBS)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+
+            FR_COMMA: FR_virgule {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp M>, <&kp M>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_QMARK: FR_interrogation {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(M)>, <&kp LS(M)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_SEMI: FR_point_virgule {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp COMMA>, <&kp COMMA>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_DOT: FR_Point {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(COMMA)>, <&kp LS(COMMA)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_COLON: FR_double_points {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp DOT>, <&kp DOT>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_FSLH: FR_slash {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(DOT)>, <&kp LS(DOT)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_EXCL: FR_exclamation {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp FSLH>, <&kp FSLH>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+
+            FR_U_GRAVE: FR_u_grave {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp SQT>, <&kp SQT>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_PERCENT: FR_pourcentage {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(SQT)>, <&kp LS(SQT)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+
+            FR_CARET: FR_chapeau {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LBKT>, <&kp LBKT>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_TREMA: FR_trema {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(LBKT)>, <&kp LS(LBKT)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_DOLLAR: FR_dollar {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RBKT>, <&kp RBKT>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_POUND: FR_Livres {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(RBKT)>, <&kp LS(RBKT)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+
+            FR_AND: FR_et {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N1>, <&kp N1>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_E_ACUTE: FR_e_aigu {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N2>, <&kp N2>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_QUOTE: FR_guillemets {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N3>, <&kp N3>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_APOS: FR_apostrophe {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N4>, <&kp N4>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_LBRC: FR_parenthese_gauche {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N5>, <&kp N5>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_E_GRAVE: FR_e_grave {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N7>, <&kp N7>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_UNDER: FR_underscore {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N8>, <&kp N8>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_CEDILLA: FR_cedille {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N9>, <&kp N9>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_A_GRAVE: FR_a_grave {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp N0>, <&kp N0>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_RBRC: FR_parenthese_droite {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp MINUS>, <&kp MINUS>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_DEG: FR_degre {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp LS(MINUS)>, <&kp LS(MINUS)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            
+            FR_TILDE: FR_tilde {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N2)>, <&kp RA(N2)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_HASH: FR_hashtag {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N3)>, <&kp RA(N3)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_LBRACE: FR_accolade_gauche {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N4)>, <&kp RA(N4)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_LBKT: FR_crochet_gauche {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N5)>, <&kp RA(N5)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_PIPE: FR_pipe {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N6)>, <&kp RA(N6)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_GRAVE: FR_grave {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N7)>, <&kp RA(N7)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_BSLH: FR_anti_slash {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N8)>, <&kp RA(N8)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_CARET2: FR_chapeau2 {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N9)>, <&kp RA(N9)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_AT: FR_arobase {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(N0)>, <&kp RA(N0)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_RBKT: FR_crochet_droit {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(MINUS)>, <&kp RA(MINUS)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_RBRACE: FR_accolade_droite {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(EQUAL)>, <&kp RA(EQUAL)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+
+            FR_EURO: FR_euro {
+                compatible = "zmk,behavior-mod-morph";
+                #binding-cells = <0>;
+                bindings = <&kp RA(E)>, <&kp RA(E)>;
+                mods = <(MOD_LSFT|MOD_RSFT)>;
+            };
+        };
+    };
+};
