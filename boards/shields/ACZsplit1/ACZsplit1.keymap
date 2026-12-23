@@ -88,7 +88,7 @@
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
             &kp F12     &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                  &kp F6      &kp F7      &kp F8      &kp F9     &kp F10     &kp F11  
-            &trans      &a_grave    &trans      &trans      &trans      &trans      &trans          &bootloader &trans      &trans      &kp UP      &trans      &trans      &trans
+            &trans      &trans    &trans      &trans      &trans      &trans      &trans          &bootloader &trans      &trans      &kp UP      &trans      &trans      &trans
             &trans      &trans      &trans      &trans      &trans      &trans      &trans          &sys_reset  &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &kp PERCENT &trans
             &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &kp EXCL    &kp DOT     &kp BACKSLASH &kp DOLLAR &trans
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
@@ -135,10 +135,10 @@
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
-            &trans      &kp TILDE   &e_grave    &kp HASH    &kp GRAVE   &trans                                  &trans      &trans      &trans      &trans      &kp UNDERSCORE &trans
-            &trans      &kp AT      &kp LEFT_BRACE &euro    &kp RIGHT_BRACE &trans  &trans          &trans      &trans      &u_grave    &trans      &trans      &trans      &trans
-            &trans      &trans      &kp LEFT_PARENTHESIS &trans &kp RIGHT_PARENTHESIS &trans &trans &trans      &trans      &trans      &trans      &pound      &trans      &trans 
-            &trans      &trans      &kp LEFT_BRACKET &c_cedilla &kp RIGHT_BRACKET &trans &trans                 &trans      &trans      &trans      &kp PIPE    &kp SEMICOLON  &trans 
+            &trans      &kp TILDE   &trans    &kp HASH    &kp GRAVE   &trans                                  &trans      &trans      &trans      &trans      &kp UNDERSCORE &trans
+            &trans      &kp AT      &kp LEFT_BRACE &euro    &kp RIGHT_BRACE &trans  &trans          &trans      &trans      &trans    &trans      &trans      &trans      &trans
+            &trans      &trans      &kp LEFT_PARENTHESIS &trans &kp RIGHT_PARENTHESIS &trans &trans &trans      &trans      &trans      &trans      &trans      &trans      &trans 
+            &trans      &trans      &kp LEFT_BRACKET &trans &kp RIGHT_BRACKET &trans &trans                 &trans      &trans      &trans      &kp PIPE    &kp SEMICOLON  &trans 
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
             >;
         };
