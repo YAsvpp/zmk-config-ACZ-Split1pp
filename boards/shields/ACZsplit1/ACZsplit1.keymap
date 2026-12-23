@@ -16,6 +16,7 @@
             #binding-cells = <0>;
             bindings = <&kp FSLH>, <&kp M>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
+            keep-mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
 
