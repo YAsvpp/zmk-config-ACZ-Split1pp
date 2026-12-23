@@ -14,8 +14,8 @@
         EXCLQ: Exclamation_Qmark {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp FLSH>, <&kp M>;
-            mods = <MOD_LSFT|MOD_RSFT>;
+            bindings = <&kp FSLH>, <&kp M>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
 
