@@ -11,23 +11,12 @@
 
 / {
     behaviors {
-        
-        // é = ALT+0130
-        e_acute: e_acute {
-            compatible = "zmk,behavior-macro";
-            label = "E_ACUTE";
-            #binding-cells = <0>;
-            bindings = ;
-        };
-
-        flsh_shift: behavior_mod_morph {
+        EXCLQ: Exclamation_Qmark {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp FLSH>, <&kp M>;
             mods = <MOD_LSFT | MOD_RSFT>;
         };
-    };
-};
     };
 
   
