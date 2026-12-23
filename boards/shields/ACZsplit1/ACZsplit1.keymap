@@ -136,7 +136,7 @@
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
             &trans      &kp TILDE   &trans    &kp HASH    &kp GRAVE   &trans                                  &trans      &trans      &trans      &trans      &kp UNDERSCORE &trans
-            &trans      &kp AT      &kp LEFT_BRACE &euro    &kp RIGHT_BRACE &trans  &trans          &trans      &trans      &trans    &trans      &trans      &trans      &trans
+            &trans      &kp AT      &kp LEFT_BRACE &trans    &kp RIGHT_BRACE &trans  &trans          &trans      &trans      &trans    &trans      &trans      &trans      &trans
             &trans      &trans      &kp LEFT_PARENTHESIS &trans &kp RIGHT_PARENTHESIS &trans &trans &trans      &trans      &trans      &trans      &trans      &trans      &trans 
             &trans      &trans      &kp LEFT_BRACKET &trans &kp RIGHT_BRACKET &trans &trans                 &trans      &trans      &trans      &kp PIPE    &kp SEMICOLON  &trans 
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
