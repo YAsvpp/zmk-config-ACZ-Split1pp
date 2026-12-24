@@ -82,9 +82,9 @@
         //  ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓                           ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
         //  ┃    F12    ┃     F1    ┃     F2    ┃     F3    ┃     F4    ┃     F5    ┃                           ┃     F6    ┃     F7    ┃     F8    ┃     F9    ┃    F10    ┃    F11    ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃     à     ┃     [     ┃     ¨     ┃     ]     ┃           ┃           ┃   ┃           ┃           ┃    HOME   ┃     UP    ┃    END    ┃           ┃           ┃
+        //  ┃           ┃     à     ┃     [     ┃     ¨     ┃     ]     ┃           ┃           ┃   ┃           ┃    PgUp   ┃    HOME   ┃     UP    ┃    END    ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃   RIGHT   ┃    DOWN   ┃    LEFT   ┃     %     ┃           ┃
+        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃           ┃    PgDn   ┃   RIGHT   ┃    DOWN   ┃    LEFT   ┃     %     ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
         //  ┃           ┃           ┃           ┃           ┃           ┃           ┃                           ┃           ┃     .     ┃     ;     ┃     ?     ┃     \     ┃           ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
@@ -93,8 +93,8 @@
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
             &kp F12     &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                  &kp F6      &kp F7      &kp F8      &kp F9      &kp F10     &kp F11  
-            &trans      &FR_A_GRAVE &trans      &FR_TREMA   &trans      &trans      &trans          &none       &trans      &kp HOME    &kp UP      &kp END     &trans      &trans
-            &trans      &trans      &trans      &trans      &trans      &trans      &trans          &none       &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &FR_PERCENT &trans
+            &trans      &FR_A_GRAVE &trans      &FR_TREMA   &trans      &trans      &trans          &none       &kp PG_UP   &kp HOME    &kp UP      &kp END     &trans      &trans
+            &trans      &trans      &trans      &trans      &trans      &trans      &trans          &none       &kp PG_DN   &kp LEFT    &kp DOWN    &kp RIGHT   &FR_PERCENT &trans
             &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &FR_DOT     &FR_SEMI     &FR_QMARK  &FR_BSLH &trans
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
             >;
@@ -141,7 +141,7 @@
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
             &trans      &FR_TILDE   &FR_E_GRAVE &FR_HASH    &FR_GRAVE   &trans                                  &trans      &trans      &trans      &trans      &trans      &trans
-            &trans      &FR_AT      &FR_LBRACE  &trans      &FR_RBRACE  &trans      &trans          &trans      &trans      &FR_U_GRAVE &trans      &trans      &trans      &trans
+            &trans      &FR_AT      &FR_LBRACE  &FR_EURO    &FR_RBRACE  &trans      &trans          &trans      &trans      &FR_U_GRAVE &trans      &trans      &trans      &trans
             &trans      &trans      &FR_DOLLAR  &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans      &FR_POUND   &FR_UNDER   &trans 
             &trans      &trans      &trans      &FR_CEDILLA &trans      &trans                                  &trans      &trans      &trans      &trans      &FR_PIPE    &trans 
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
