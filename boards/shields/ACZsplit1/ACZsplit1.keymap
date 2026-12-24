@@ -32,23 +32,23 @@
             label = "DEFAULT";
 
         //  ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓                           ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-        //  ┃    ESP    ┃     1     ┃     2     ┃     3     ┃     4     ┃     5     ┃                           ┃     6     ┃     7     ┃     8     ┃     9     ┃     O     ┃    DEL    ┃
+        //  ┃    ESP    ┃     1     ┃     2     ┃     3     ┃     4     ┃     5     ┃                           ┃     6     ┃     7     ┃     8     ┃     9     ┃     O     ┃    BSPC   ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃    TAB    ┃     A     ┃     Z     ┃     E     ┃     R     ┃     T     ┃    N/A    ┃   ┃    N/A    ┃     Y     ┃     U     ┃     I     ┃     O     ┃     P     ┃    BSPC   ┃
+        //  ┃    TAB    ┃     A     ┃     Z     ┃     E     ┃     R     ┃     T     ┃    N/A    ┃   ┃    N/A    ┃     Y     ┃     U     ┃     I     ┃     O     ┃     P     ┃   ENTER   ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃   SHIFT   ┃     Q     ┃     S     ┃     D     ┃     F     ┃     G     ┃    N/A    ┃   ┃    N/A    ┃     H     ┃     J     ┃     K     ┃     L     ┃     M     ┃   ENTER   ┃
+        //  ┃   SHIFT   ┃     Q     ┃     S     ┃     D     ┃     F     ┃     G     ┃    N/A    ┃   ┃    N/A    ┃     H     ┃     J     ┃     K     ┃     L     ┃     M     ┃   SHIFT   ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃    CTRL   ┃     W     ┃     X     ┃     C     ┃     V     ┃     B     ┃                           ┃     N     ┃    , ?    ┃    ; .    ┃    : /    ┃    ! §    ┃   SHIFT   ┃
+        //  ┃    CTRL   ┃     W     ┃     X     ┃     C     ┃     V     ┃     B     ┃                           ┃     N     ┃     ,     ┃     :     ┃     !     ┃     /     ┃    CTRL   ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         //                                      ┃    FN     ┃    ALT    ┃   LOWER   ┃   SPACE   ┃   ┃    BSPC   ┃   UPPER   ┃   ALTGR   ┃     OS    ┃
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
         bindings = <
-            &kp ESC     &kp N1      &kp N2      &kp N3      &kp N4      &kp N5                                  &kp N6      &kp N7      &kp N8      &kp N9      &kp N0      &kp DEL
-            &kp TAB     &kp Q       &kp W       &kp E       &kp R       &kp T       &EXCLQ          &none       &kp Y       &kp U       &kp I       &kp O       &kp P       &kp BSPC
-            &kp LSHIFT  &kp A       &kp S       &kp D       &kp F       &kp G       &none           &none       &kp H       &kp J       &kp K       &kp L       &kp SEMI    &kp ENTER
-            &kp LCTRL   &kp Z       &kp X       &kp C       &kp V       &kp B                                   &kp N       &kp M       &kp COMMA   &kp DOT     &kp FSLH    &kp RSHIFT
-                                                &mo FN      &kp LALT   &mo LOWER   &kp SPACE          &kp BSPC    &mo UPPER   &mo ALTGR   &kp LGUI
+            &kp ESC     &kp KP_N1   &kp KP_N2   &kp KP_N3   &kp KP_N4   &kp KP_N5                               &kp KP_N6   &kp KP_N7   &kp KP_N8   &kp KP_N9   &kp KP_N0   &kp BSPC
+            &kp TAB     &kp Q       &kp W       &kp E       &kp R       &kp T       &none           &none       &kp Y       &kp U       &kp I       &kp O       &kp P       &kp ENTER
+            &kp LSHIFT  &kp A       &kp S       &kp D       &kp F       &kp G       &none           &none       &kp H       &kp J       &kp K       &kp L       &kp SEMI    &kp RSHIFT
+            &kp LCTRL   &kp Z       &kp X       &kp C       &kp V       &kp B                                   &kp N       &FR_COMMA   &FR_COLON   &FR_EXCL    &FR_FSLH    &kp RCTRL
+                                                &mo FN      &kp LALT   &mo LOWER   &kp SPACE        &kp BSPC    &mo UPPER   &mo ALTGR   &kp LGUI
             >;
         };
 
@@ -56,22 +56,22 @@
         label = "LOWER";
     
         //  ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓                           ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-        //  ┃           ┃     &     ┃     é     ┃     "     ┃     '     ┃           ┃                           ┃           ┃    (7)    ┃    (8)    ┃    (9)    ┃     -     ┃           ┃
+        //  ┃     ²     ┃     &     ┃     é     ┃     "     ┃     '     ┃           ┃                           ┃           ┃    (7)    ┃    (8)    ┃    (9)    ┃     *     ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃     ^     ┃           ┃           ┃ BOOTLOADER┃   ┃           ┃           ┃     4     ┃     5     ┃     6     ┃     +     ┃           ┃
+        //  ┃           ┃           ┃     (     ┃     ^     ┃     )     ┃           ┃           ┃   ┃           ┃           ┃     4     ┃     5     ┃     6     ┃     +     ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃     <     ┃           ┃     >     ┃           ┃  SYS RST  ┃   ┃           ┃           ┃     1     ┃     2     ┃     3     ┃     <     ┃           ┃
+        //  ┃           ┃           ┃     <     ┃           ┃     >     ┃           ┃           ┃   ┃           ┃           ┃     1     ┃     2     ┃     3     ┃     -     ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃                           ┃           ┃     0     ┃     2     ┃     3     ┃     >     ┃           ┃
+        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃                           ┃           ┃     0     ┃           ┃           ┃    (/)    ┃           ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         //                                      ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
-            &trans      &kp AMPS    &kp N2    &kp DQT     &kp APOS    &trans                                  &none       &trans      &kp CARET   &kp KP_MULTIPLY &kp KP_MINUS &none
-            &trans      &trans      &trans      &trans      &trans      &trans      &bootloader     &trans      &trans      &kp KP_N4   &kp KP_N5   &kp KP_N6   &kp KP_PLUS &trans
-            &trans      &trans      &kp LESS_THAN &trans &kp GREATER_THAN &trans    &sys_reset      &trans      &trans      &kp KP_N1   &kp KP_N2   &kp KP_N3   &kp KP_SLASH     &trans
-            &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &kp KP_N0   &kp KP_DOT  &kp KP_COMMA &kp KP_MULTIPLY &trans
+            &kp_GRAVE   &FR_AND    &FR_E_ACUTE  &FR_QUOTE   &FR_APOS    &trans                                  &none       &trans      &trans      &trans      &kp KP_MULTIPLY  &none
+            &trans      &trans      &FR_LBRC    &FR_CARET   &FR_RBRC    &trans      &none           &trans      &trans      &kp KP_N4   &kp KP_N5   &kp KP_N6   &kp KP_PLUS &trans
+            &trans      &trans      &FR_LESS    &trans      &FR_GREATER &trans      &none           &trans      &trans      &kp KP_N1   &kp KP_N2   &kp KP_N3   &kp KP_MINUS &trans
+            &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &kp KP_N0   &trans      &trans      &trans     &trans
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
             >;
         };
@@ -82,20 +82,20 @@
         //  ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓                           ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
         //  ┃    F12    ┃     F1    ┃     F2    ┃     F3    ┃     F4    ┃     F5    ┃                           ┃     F6    ┃     F7    ┃     F8    ┃     F9    ┃    F10    ┃    F11    ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃     à     ┃           ┃     ^     ┃           ┃           ┃           ┃   ┃ BOOTLOADER┃           ┃           ┃     UP    ┃           ┃           ┃           ┃
+        //  ┃           ┃     à     ┃     [     ┃     ¨     ┃     ]     ┃           ┃           ┃   ┃           ┃           ┃    HOME   ┃     UP    ┃    END    ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃  SYS RST  ┃           ┃   RIGHT   ┃    DOWN   ┃    LEFT   ┃     %     ┃           ┃
+        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃   RIGHT   ┃    DOWN   ┃    LEFT   ┃     %     ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃                           ┃           ┃     !     ┃     .     ┃     \     ┃     $     ┃           ┃
+        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃                           ┃           ┃     .     ┃     ;     ┃     ?     ┃     \     ┃           ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         //                                      ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
-            &kp F12     &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                  &kp F6      &kp F7      &kp F8      &kp F9     &kp F10     &kp F11  
-            &trans      &trans    &trans      &trans      &trans      &trans      &trans          &bootloader &trans      &trans      &kp UP      &trans      &trans      &trans
-            &trans      &trans      &trans      &trans      &trans      &trans      &trans          &sys_reset  &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &kp PERCENT &trans
-            &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &kp EXCL    &kp DOT     &kp BACKSLASH &kp DOLLAR &trans
+            &kp F12     &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                                  &kp F6      &kp F7      &kp F8      &kp F9      &kp F10     &kp F11  
+            &trans      &FR_A_GRAVE &trans      &FR_TREMA   &trans      &trans      &trans          &none       &trans      &kp HOME    &kp UP      &kp END     &trans      &trans
+            &trans      &trans      &trans      &trans      &trans      &trans      &trans          &none       &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &FR_PERCENT &trans
+            &trans      &trans      &trans      &trans      &trans      &trans                                  &trans      &FR_DOT     &FR_SEMI     &FR_QMARK  &FR_BSLH &trans
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
             >;
         };
@@ -104,23 +104,23 @@
         label = "FN";
         
         //  ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓                           ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-        //  ┃ ZMK STUDIO┃    PREV   ┃PLAY  PAUSE┃    NEXT   ┃ VOL DOWN  ┃  VOL  UP  ┃                           ┃    MUTE   ┃    CALC   ┃           ┃           ┃           ┃           ┃
+        //  ┃  ON / OFF ┃    PREV   ┃PLAY  PAUSE┃    NEXT   ┃ VOL DOWN  ┃  VOL  UP  ┃                           ┃    MUTE   ┃    CALC   ┃           ┃           ┃           ┃  BT CLEAR ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃  BT CLEAR ┃   ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃
+        //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
         //  ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃           ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
         //  ┃           ┃    BT 1   ┃    BT 2   ┃    BT 3   ┃           ┃           ┃                           ┃           ┃           ┃           ┃           ┃           ┃           ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-        //                                      ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃
+        //                                      ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃ ZMK STUDIO┃
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
-            &studio_unlock &kp C_PREV  &kp C_PLAY_PAUSE &kp C_NEXT &kp C_VOL_DN &kp C_VOL_UP                    &kp C_MUTE  &kp K_CALC  &trans      &trans      &trans      &trans
-            &trans      &trans      &trans      &trans      &trans      &trans      &bt BT_CLR      &trans      &trans      &trans      &trans      &trans      &trans      &trans 
+            &soft_off   &kp C_PREV  &kp C_PLAY_PAUSE &kp C_NEXT &kp C_VOL_DN &kp C_VOL_UP                       &kp C_MUTE  &kp K_CALC  &trans      &trans      &trans      &bt BT_CLR
+            &trans      &trans      &trans      &trans      &trans      &trans      &none           &trans      &trans      &trans      &trans      &trans      &trans      &trans 
             &trans      &trans      &trans      &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans 
             &trans      &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &trans  &trans   &trans              &trans      &trans      &trans      &trans      &trans      &trans      &trans 
-                                                &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
+                                                &trans      &trans      &trans      &trans          &trans      &trans      &trans      &studio_unlock
             >;
         };
 
@@ -132,18 +132,18 @@
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
         //  ┃           ┃     @     ┃     {     ┃     €     ┃     }     ┃           ┃           ┃   ┃           ┃           ┃     ù     ┃           ┃           ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃     (     ┃           ┃     )     ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃     £     ┃           ┃           ┃
+        //  ┃           ┃           ┃     $     ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃     £     ┃           ┃           ┃
         //  ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┛   ┗━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-        //  ┃           ┃           ┃     [     ┃           ┃     ]     ┃           ┃                           ┃           ┃           ┃           ┃     |     ┃     ;     ┃           ┃
+        //  ┃           ┃           ┃           ┃     ç     ┃           ┃           ┃                           ┃           ┃           ┃           ┃           ┃     |     ┃           ┃
         //  ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓   ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         //                                      ┃           ┃           ┃           ┃           ┃   ┃           ┃           ┃           ┃           ┃
         //                                      ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
         bindings = <
         //  |           |           |           |           |           |           |           |   |           |           |           |           |           |           |           |
-            &trans      &FR_TILDE   &FR_E_GRAVE &FR_HASH    &FR_GRAVE   &trans                                  &trans      &FR_U_GRAVE &trans      &trans      &trans      &trans
-            &trans      &FR_AT      &FR_LBRACE  &trans      &FR_RBRACE  &trans      &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans
-            &trans      &trans      &FR_LBRC    &trans      &FR_RBRC    &trans      &trans          &trans      &trans      &trans      &trans      &trans      &trans      &trans 
-            &trans      &trans      &FR_LBKT    &trans      &FR_RBKT    &trans                                  &trans      &trans      &trans      &kp PIPE    &FR_SEMI    &trans 
+            &trans      &FR_TILDE   &FR_E_GRAVE &FR_HASH    &FR_GRAVE   &trans                                  &trans      &trans      &trans      &trans      &trans      &trans
+            &trans      &FR_AT      &FR_LBRACE  &trans      &FR_RBRACE  &trans      &trans          &trans      &trans      &FR_U_GRAVE &trans      &trans      &trans      &trans
+            &trans      &trans      &FR_DOLLAR  &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans      &FR_POUND   &trans      &trans 
+            &trans      &trans      &trans      &FR_CEDILLA &trans      &trans                                  &trans      &trans      &trans      &trans      &FR_PIPE    &trans 
                                                 &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans
             >;
         };
